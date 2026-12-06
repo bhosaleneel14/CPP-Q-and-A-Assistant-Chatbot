@@ -12,3 +12,6 @@ A conversational chatbot designed to help developers, students, and enthusiasts 
 * **Interactive CLI / Web Interface:** *(Update this based on your actual interface, e.g., Command-Line Interface, Web App, or Discord Bot)*.
 
 ---
+
+## 🚧 Status: Work in Progress
+Currently building the layout & design. More feature will be added soon!
